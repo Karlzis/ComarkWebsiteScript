@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "Comark - Industrial Internet Communication Expert",
+    "description": "Shenzhen Comark Technology Co., Ltd. specializes in industrial switches, fieldbus, industrial wireless and device networking for rail transit, power, petrochemical and more."
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "solutions": "Solutions",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Industrial Internet Communication Expert",
+    "title": "Connecting Industry",
+    "titleHighlight": "Reliable Communication",
+    "subtitle": "Comark delivers industrial Ethernet switches, fieldbus, wireless and device networking solutions built for harsh environments — stable, secure and efficient.",
+    "ctaProducts": "Browse Products",
+    "ctaContact": "Get in Touch",
+    "stats": {
+      "products": "Core Product Lines",
+      "industries": "Industry Solutions",
+      "support": "Support Hotline"
+    }
+  },
+  "home": {
+    "productsTitle": "Product Center",
+    "productsSubtitle": "Industrial switches, fieldbus, wireless and interconnection devices",
+    "solutionsTitle": "Solutions",
+    "solutionsSubtitle": "Proven deployments in rail transit, power, petrochemical and more",
+    "newsTitle": "News",
+    "newsSubtitle": "Latest updates from Comark",
+    "viewAll": "View All",
+    "readMore": "Read More"
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Industrial Ethernet switches, fieldbus, wireless and converters for demanding industrial communication needs.",
+    "categories": {
+      "switch": "Industrial Switches",
+      "fieldbus": "Industrial Fieldbus",
+      "wireless": "Industrial Wireless",
+      "converter": "Fiber & Interconnection"
+    },
+    "learnMore": "Learn More",
+    "inquire": "Inquire"
+  },
+  "solutions": {
+    "title": "Solutions",
+    "subtitle": "End-to-end networking solutions for rail transit, mining, power, petrochemical and security industries.",
+    "explore": "Explore",
+    "industries": {
+      "rail": {
+        "title": "Rail Transit",
+        "description": "Case studies and applications of industrial Ethernet switches and wireless AP/Wi-Fi6 in rail transit systems."
+      },
+      "mining": {
+        "title": "Industrial & Mining",
+        "description": "High-reliability Ethernet switching and wireless coverage for mines, factories and complex industrial sites."
+      },
+      "power": {
+        "title": "Power Industry",
+        "description": "Secure networking for substations, distribution automation and power system applications."
+      },
+      "petrochemical": {
+        "title": "Petrochemical",
+        "description": "Solutions meeting explosion-proof, wide-temperature and anti-interference requirements for process control networks."
+      },
+      "security": {
+        "title": "Security & Others",
+        "description": "Industrial-grade networking extended to surveillance, smart city and unified device management."
+      }
+    }
+  },
+  "about": {
+    "title": "About Comark",
+    "subtitle": "Shenzhen Comark Technology Co., Ltd. — Professional manufacturer of industrial internet communication",
+    "intro": "Comark focuses on R&D and manufacturing of industrial internet communication products, including industrial Ethernet switches, fieldbus (PROFIBUS-to-fiber, etc.), industrial wireless, fiber converters and device networking modules. We serve rail transit, power, petrochemical, mining and manufacturing with reliable products and professional technical support.",
+    "mission": {
+      "title": "Our Mission",
+      "text": "Empowering China's manufacturing digitalization and intelligence with reliable industrial communication technology."
+    },
+    "values": {
+      "title": "Core Values",
+      "reliability": "Industrial Reliability",
+      "reliabilityDesc": "Wide temperature, anti-interference, redundancy for harsh conditions",
+      "innovation": "Continuous Innovation",
+      "innovationDesc": "Following industrial Ethernet, PROFINET, Wi-Fi6 and beyond",
+      "service": "Professional Service",
+      "serviceDesc": "Full-cycle support from selection to deployment and after-sales"
+    },
+    "highlights": {
+      "title": "Why Comark",
+      "items": [
+        "Proprietary industrial communication products",
+        "Proven multi-industry application cases",
+        "Comprehensive technical documentation and downloads",
+        "Nationwide 400 hotline and local support"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Reach out for product selection, solution design or technical support. We will respond promptly.",
+    "hotline": "Toll-Free Hotline",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "form": {
+      "name": "Name",
+      "company": "Company",
+      "phone": "Phone",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Submit",
+      "note": "This is a marketing demo site. The form is not connected to a backend. Please call or email us directly."
+    }
+  },
+  "footer": {
+    "tagline": "Industrial Internet Communication Expert",
+    "copyright": "© Shenzhen Comark Technology Co., Ltd.",
+    "icp": "粤ICP备20067411号"
+  },
+  "common": {
+    "hotline": "400-863-2699",
+    "contactUs": "Contact Us",
+    "backHome": "Back to Home"
+  }
+}

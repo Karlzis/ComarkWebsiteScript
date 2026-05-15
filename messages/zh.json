@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "讯记科技 - 工业互联网通信专家",
+    "description": "深圳市讯记科技有限公司，专注工业交换机、工业总线、工业无线与设备联网，为轨道交通、电力、石油化工等行业提供可靠通信解决方案。"
+  },
+  "nav": {
+    "home": "首页",
+    "products": "产品中心",
+    "solutions": "解决方案",
+    "about": "关于我们",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "badge": "工业互联网通信专家",
+    "title": "连接工业未来",
+    "titleHighlight": "可靠通信",
+    "subtitle": "讯记科技专注工业以太网交换机、工业总线、工业无线与设备联网，为严苛工业环境提供稳定、安全、高效的通信产品与解决方案。",
+    "ctaProducts": "浏览产品",
+    "ctaContact": "咨询方案",
+    "stats": {
+      "products": "核心产品系列",
+      "industries": "行业解决方案",
+      "support": "技术支持热线"
+    }
+  },
+  "home": {
+    "productsTitle": "产品中心",
+    "productsSubtitle": "覆盖工业交换机、总线通信、工业无线等核心产品线",
+    "solutionsTitle": "解决方案",
+    "solutionsSubtitle": "深耕轨道交通、电力、石油化工等关键行业",
+    "newsTitle": "新闻资讯",
+    "newsSubtitle": "了解讯记科技最新动态",
+    "viewAll": "查看全部",
+    "readMore": "阅读更多"
+  },
+  "products": {
+    "title": "产品中心",
+    "subtitle": "工业以太网交换机、工业总线、工业无线与互联设备，满足严苛工况下的稳定通信需求。",
+    "categories": {
+      "switch": "工业交换机",
+      "fieldbus": "工业总线",
+      "wireless": "工业无线",
+      "converter": "光电转换与互联"
+    },
+    "learnMore": "了解详情",
+    "inquire": "咨询产品"
+  },
+  "solutions": {
+    "title": "解决方案",
+    "subtitle": "基于工业通信产品矩阵，为轨道交通、厂矿、电力、石化等行业提供端到端组网方案。",
+    "explore": "了解方案",
+    "industries": {
+      "rail": {
+        "title": "轨道交通",
+        "description": "涵盖轨交系统案例及应用说明，工业以太网交换机、工业交换机及工业无线 AP/Wi-Fi6 在轨交系统的典型应用。"
+      },
+      "mining": {
+        "title": "工业厂矿",
+        "description": "面向矿山、制造等复杂工业现场，提供高可靠以太网交换与无线覆盖，保障生产数据实时传输。"
+      },
+      "power": {
+        "title": "电力行业",
+        "description": "电力系统案例及应用说明，工业通信设备在变电站、配电自动化等场景的安全组网实践。"
+      },
+      "petrochemical": {
+        "title": "石油化工",
+        "description": "满足防爆、宽温、抗干扰等严苛要求，为石化生产控制网络提供稳定通信保障。"
+      },
+      "security": {
+        "title": "安防及其他",
+        "description": "工业级组网方案延伸至安防监控、智慧城市等场景，实现设备统一接入与管理。"
+      }
+    }
+  },
+  "about": {
+    "title": "关于讯记",
+    "subtitle": "深圳市讯记科技有限公司 — 工业互联网通信领域的专业制造商",
+    "intro": "讯记科技（Comark）专注于工业互联网通信产品的研发与制造，产品涵盖工业以太网交换机、工业总线通信（含 PROFIBUS 转光纤等）、工业无线、光电转换器及设备联网模块。公司服务于轨道交通、电力、石油化工、厂矿制造等行业，以可靠的产品品质与专业的技术支持赢得客户信赖。",
+    "mission": {
+      "title": "企业使命",
+      "text": "以可靠的工业通信技术，助力中国制造数字化、智能化升级。"
+    },
+    "values": {
+      "title": "核心价值",
+      "reliability": "工业级可靠",
+      "reliabilityDesc": "宽温、抗干扰、冗余设计，适应严苛工况",
+      "innovation": "持续创新",
+      "innovationDesc": "紧跟工业以太网、PROFINET、Wi-Fi6 等技术演进",
+      "service": "专业服务",
+      "serviceDesc": "从选型、组网到售后，全周期技术支持"
+    },
+    "highlights": {
+      "title": "企业优势",
+      "items": [
+        "自主知识产权工业通信产品",
+        "多行业成熟应用案例",
+        "完善的技术文档与下载支持",
+        "400 全国服务热线与本地化服务"
+      ]
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "欢迎咨询产品选型、方案设计或技术支持，我们将尽快与您联系。",
+    "hotline": "免费服务热线",
+    "phone": "总机",
+    "email": "邮箱",
+    "address": "地址",
+    "form": {
+      "name": "姓名",
+      "company": "公司名称",
+      "phone": "联系电话",
+      "email": "电子邮箱",
+      "message": "留言内容",
+      "submit": "提交咨询",
+      "note": "此为展示站点，表单暂未接入后端。请直接拨打热线或发送邮件联系我们。"
+    }
+  },
+  "footer": {
+    "tagline": "工业互联网通信专家",
+    "copyright": "版权所有：深圳市讯记科技有限公司",
+    "icp": "粤ICP备20067411号"
+  },
+  "common": {
+    "hotline": "400-863-2699",
+    "contactUs": "联系我们",
+    "backHome": "返回首页"
+  }
+}
